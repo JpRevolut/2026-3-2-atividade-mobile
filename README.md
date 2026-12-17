@@ -12,14 +12,15 @@
 ---
 ## Relato da atividade
 
-Nome do aluno e seu link do linkedin e github
+Aluno: João Pedro Nascimento da Silva
+GitHub: https://github.com/JpRevolut
 
 ### Frontend mobile no navegador
 
-> Publica aqui o print da aplicação react native no navegador
+![Aplicação React Native no navegador](web/screenshots/navegador.png)
 
 ### Frontend mobile no celular
 
-> Publica aqui o print da aplicação react native no celular
+![Aplicação React Native no celular](web/screenshots/celular.png)
 
 ---
